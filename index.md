@@ -12,6 +12,7 @@ Our team is part of the [**Maastricht Multimodal Molecular Imaging Institute (M4
 ---
 # News
 
+* _July 2026:_ Idil Köker joined Cabukusta lab as PhD candidate with LipidBRIGHT. Welcome Idil ✨
 * _May 2026:_ Sneha's paper is accepted in Analytical Chemistry 🎉
 * [See more news](news.md)
 
@@ -29,7 +30,6 @@ Maastricht Multimodal Molecular Imaging Institute (M4I)
 ### Socials and other
 
 [Bluesky](https://bsky.app/profile/birolcabukusta.bsky.social) \
-[Instagram](https://www.instagram.com/birolcabukusta) \
 [Linkedin](https://www.linkedin.com/in/birol-cabukusta-712a32283/) \
 [GitHub](https://github.com/birolcabukusta?tab=repositories)
 
