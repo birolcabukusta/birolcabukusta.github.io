@@ -3,9 +3,11 @@
 ## 2026
 
 
-
+### September
+* New internship students, Anne and Dayannara, joined the team for the academic year 🧬🧬
+   
 ### July
-
+* Idil Köker joined Cabukusta lab as PhD candidate with LipidBRIGHT. Welcome Idil ✨
 ### May
 
 * Sneha's paper is accepted in Analytical Chemistry 🎉
