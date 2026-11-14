@@ -22,7 +22,13 @@ _PhD candidate_
 
 ## Internship students 
 
-**Maja Wišnik**\
+**Anne Boersema**\
 _MSc Student_
 
+**Dayannara Yepes Mariscal**\
+_MSc Student_
+
+
 ## Past members
+**Maja Wišnik**\
+_MSc Student_
