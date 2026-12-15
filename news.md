@@ -2,7 +2,7 @@
 
 ## 2026
 
-### November
+### December
 * Our research on Deciphering Organelle Lipid Landscapes has received funding by the Dutch Research Council. [Press release](https://www.nwo.nl/en/news/twenty-innovative-research-projects-awarded-through-open-competition-domain-science-m-programme) 🧪🧬🎉
 
 ### November
