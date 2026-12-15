@@ -12,6 +12,10 @@ Our team is part of the [**Maastricht Multimodal Molecular Imaging Institute (M4
 ---
 # News
 
+* _December 2026:_ Our research on **Deciphering Organelle Lipid Landscapes** has received funding by the Dutch Research Council. [Press release](https://www.nwo.nl/en/news/twenty-innovative-research-projects-awarded-through-open-competition-domain-science-m-programme) 🧪🧬🎉
+
+* _November 2026:_ Shalom's paper on how VAPB regulates lipid droplet homeostasis is now accepted in [Communications Biology](https://www.nature.com/articles/s42003-026-11531-y) 🎉
+
 * _July 2026:_ Idil Köker joined Cabukusta lab as PhD candidate with LipidBRIGHT. Welcome Idil ✨
 * _May 2026:_ Sneha's paper is accepted in Analytical Chemistry 🎉
 * [See more news](news.md)
