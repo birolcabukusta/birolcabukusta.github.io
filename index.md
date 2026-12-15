@@ -37,6 +37,9 @@ Maastricht Multimodal Molecular Imaging Institute (M4I)
 [Linkedin](https://www.linkedin.com/in/birol-cabukusta-712a32283/) \
 [GitHub](https://github.com/birolcabukusta?tab=repositories)
 
+# Funding
+Our research is supported by Maastricht University, Maastricht Multimodal Molecular Imaging Institute (M4I), Marie Skłodowska-Curie Doctoral Network [LipidBRIGHT](https://www.lipidbright.eu/), [ALS Nederland](https://www.als.nl/onderzoek/lipals-lipid-droplet-defects-in-vapb-mediated-familial-als/), and [Dutch Research Council](www.nwo.nl/en)
+
 ---
 <img src="/images/Combined logos.png" width="700">
 
