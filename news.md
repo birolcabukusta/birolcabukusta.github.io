@@ -13,6 +13,7 @@
    
 ### July
 * Idil Köker joined Cabukusta lab as PhD candidate with the EU training network [LipidBRIGHT](https://www.lipidbright.eu/). Welcome Idil ✨
+
 ### May
 
 * Sneha's paper is accepted in Analytical Chemistry 🎉
