@@ -78,22 +78,22 @@ University account.
 <small>Cell bank and documentation</small>
 </a>
 
-<a href="ANTIBODIES_URL" target="_blank" rel="noopener noreferrer">
+<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Antibodies.xlsx?d=w047fafa452dc49a1bafb8b15ea36e843&csf=1&web=1&e=efblqI" target="_blank" rel="noopener noreferrer">
 <strong>Antibodies ↗</strong>
 <small>Inventory and validation</small>
 </a>
 
-<a href="PRIMERS_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="PRIMERS_URL" target="_blank" rel="noopener noreferrer">
 <strong>Primers ↗</strong>
 <small>Oligonucleotide collection</small>
 </a>
 
-<a href="REAGENTS_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="REAGENTS_URL" target="_blank" rel="noopener noreferrer">
 <strong>Reagents ↗</strong>
 <small>Chemicals and consumables</small>
 </a>
 
-<a href="FREEZERS_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="FREEZERS_URL" target="_blank" rel="noopener noreferrer">
 <strong>Freezers ↗</strong>
 <small>Storage maps and locations</small>
 </a>
@@ -104,17 +104,17 @@ University account.
 
 <div class="lab-grid">
 
-<a href="PROTOCOLS_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="PROTOCOLS_URL" target="_blank" rel="noopener noreferrer">
 <strong>Protocols ↗</strong>
 <small>Experimental procedures and SOPs</small>
 </a>
 
-<a href="EQUIPMENT_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="EQUIPMENT_URL" target="_blank" rel="noopener noreferrer">
 <strong>Equipment ↗</strong>
 <small>Manuals and instructions</small>
 </a>
 
-<a href="BIOINFORMATICS_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="BIOINFORMATICS_URL" target="_blank" rel="noopener noreferrer">
 <strong>Bioinformatics ↗</strong>
 <small>Scripts and analysis workflows</small>
 </a>
@@ -125,17 +125,17 @@ University account.
 
 <div class="lab-grid">
 
-<a href="HANDBOOK_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="HANDBOOK_URL" target="_blank" rel="noopener noreferrer">
 <strong>Lab handbook ↗</strong>
 <small>Onboarding and lab guidelines</small>
 </a>
 
-<a href="MEETINGS_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="MEETINGS_URL" target="_blank" rel="noopener noreferrer">
 <strong>Lab meetings ↗</strong>
 <small>Schedules and presentations</small>
 </a>
 
-<a href="ORDERING_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="ORDERING_URL" target="_blank" rel="noopener noreferrer">
 <strong>Ordering ↗</strong>
 <small>Purchasing and stock management</small>
 </a>
