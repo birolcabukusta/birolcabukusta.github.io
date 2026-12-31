@@ -73,6 +73,12 @@ University account.
 <small>Inventory, maps and sequences</small>
 </a>
 
+
+<a href="https://maastrichtuniversity-my.sharepoint.com/:f:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Plasmid%20maps?d=w7f08cbbc86d64bb1a3f1d2476645718c&csf=1&web=1&e=NXBIcd" target="_blank" rel="noopener noreferrer">
+<strong>Plasmid maps ↗</strong>
+<small>Directory with Snapgene / ApE files</small>
+</a>
+
 <a href="https://docs.google.com/spreadsheets/d/1UcRC9Q1M1HQB828EIpJKncxTYKl6LJVcALqmpuwYsmM/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
 <strong>Cell lines ↗</strong>
 <small>Cell bank and documentation</small>
@@ -81,11 +87,6 @@ University account.
 <a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Antibodies.xlsx?d=w047fafa452dc49a1bafb8b15ea36e843&csf=1&web=1&e=efblqI" target="_blank" rel="noopener noreferrer">
 <strong>Antibodies ↗</strong>
 <small>Inventory and validation</small>
-</a>
-
-<a class="not-ready" href="PRIMERS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Primers ↗</strong>
-<small>Oligonucleotide collection</small>
 </a>
 
 <a class="not-ready" href="REAGENTS_URL" target="_blank" rel="noopener noreferrer">
