@@ -73,7 +73,7 @@ University account.
 <small>Inventory, maps and sequences</small>
 </a>
 
-<a class="not-ready" href="CELL_LINES_URL" target="_blank" rel="noopener noreferrer">
+<a href="https://docs.google.com/spreadsheets/d/1UcRC9Q1M1HQB828EIpJKncxTYKl6LJVcALqmpuwYsmM/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
 <strong>Cell lines ↗</strong>
 <small>Cell bank and documentation</small>
 </a>
