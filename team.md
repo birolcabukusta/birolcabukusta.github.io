@@ -1,41 +1,5 @@
 # Team
 
-## Current team
-
-**Birol Cabukusta**\
-  _Group leader_
-
-**Shalom Borst Pauwels**\
-  _PhD candidate_\
-  _(Co-supervision with Jacques Neefjes lab - LUMC)_ 
-
-**Julia Boeré**\
-_Research technician_ \
-\
-**Ye Gao**\
-_Researcher_ \
-\
-**Sneha Hakke**\
-_PhD candidate_ \
-\
-**Idil Köker**\
-_PhD candidate_
-
-
-**Anne Boersema**\
-_MSc Student_
-
-**Dayannara Yepes Mariscal**\
-_MSc Student_
-
-####
-
----
-layout: default
-title: Members portal | Cabukusta Research Group
-internal: true
----
-
 <style>
 .lab-grid {
     display: grid;
@@ -80,14 +44,41 @@ internal: true
     padding-left: 12px;
 }
     
-/* Not ready */
-.lab-grid a.not-ready {
-    background-color: #ffebeb;
-    border-color: #e57373;
-    color: #c62828;
-}
-
 </style>
+
+## Current team
+
+**Birol Cabukusta**\
+  _Group leader_
+
+**Shalom Borst Pauwels**\
+  _PhD candidate_\
+  _(Co-supervision with Jacques Neefjes lab - LUMC)_ 
+
+**Julia Boeré**\
+_Research technician_ \
+\
+**Ye Gao**\
+_Researcher_ \
+\
+**Sneha Hakke**\
+_PhD candidate_ \
+\
+**Idil Köker**\
+_PhD candidate_
+
+
+**Anne Boersema**\
+_MSc Student_
+
+**Dayannara Yepes Mariscal**\
+_MSc Student_
+
+####
+
+
+
+
 
 ## Lab Members
 
