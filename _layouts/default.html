@@ -2,6 +2,10 @@
 <html lang="en">
 <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 <head>
+    {% if page.internal %}
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    {% endif %}
     <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
 
     <meta charset="utf-8">
