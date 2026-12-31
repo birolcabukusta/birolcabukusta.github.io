@@ -104,6 +104,7 @@ title: Team | Cabukusta Research Group
 <strong>Shalom Borst Pauwels</strong>
 <small>PhD candidate</small>
 <span class="details">Co-supervised with Jacques Neefjes, LUMC</span>
+<span class="details">Regulation of lipid droplet homeostasis by the endoplasmic reticulum</span>
 </a>
 
 <a>
