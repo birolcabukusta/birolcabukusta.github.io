@@ -142,4 +142,9 @@ University account.
 <small>Purchasing and stock management</small>
 </a>
 
+<a class="not-ready" href="RESP_LIST" target="_blank" rel="noopener noreferrer">
+<strong>Lab tasks ↗</strong>
+<small>Responsibilities list of lab members</small>
+</a>
+
 </div>
