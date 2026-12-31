@@ -1,171 +1,151 @@
+---
+layout: default
+title: Team | Cabukusta Research Group
+---
+
 # Team
 
 <style>
-.lab-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 14px;
-    margin: 20px 0 35px;
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 25px 0 45px;
 }
 
-.lab-grid a {
+/* Individual team members */
+.team-list a {
     display: block;
-    padding: 18px;
-    border: 1px solid #dddddd;
-    border-radius: 5px;
+    padding: 5px 18px;
+    border-left: 3px solid #ff0f00;
     text-decoration: none;
     color: #272727;
     transition: all 0.2s ease;
 }
 
-.lab-grid a:hover {
-    border-color: #ff0f00;
-    background: #fff8f7;
+/* Clickable profiles */
+.team-list a[href]:hover {
+    background-color: #fff5f4;
     color: #ff0f00;
+    padding-left: 25px;
+    cursor: pointer;
 }
 
-.lab-grid strong {
-    display: block;
-    font-size: 19px;
-    margin-bottom: 6px;
+/* Non-clickable profiles */
+.team-list a:not([href]) {
+    cursor: default;
 }
 
-.lab-grid small {
+/* Names */
+.team-list strong {
     display: block;
-    color: #777;
-    font-size: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+/* Positions */
+.team-list small {
+    display: block;
+    color: #666666;
+    font-size: 17px;
     line-height: 1.4;
 }
 
-.lab-note {
+/* Additional information */
+.team-list .details {
+    display: block;
+    color: #888888;
     font-size: 15px;
-    color: #777;
-    border-left: 3px solid #ff0f00;
-    padding-left: 12px;
+    font-style: italic;
+    line-height: 1.4;
+    margin-top: 3px;
 }
-    
+
+/* Past members */
+.team-list.past a {
+    border-left: 3px solid #cccccc;
+}
+
+.team-list.past strong {
+    color: #555555;
+}
+
+/* Mobile devices */
+@media screen and (max-width: 600px) {
+    .team-list {
+        gap: 20px;
+    }
+
+    .team-list a {
+        padding: 5px 14px;
+    }
+
+    .team-list strong {
+        font-size: 18px;
+    }
+
+    .team-list small {
+        font-size: 16px;
+    }
+}
 </style>
 
 ## Current team
 
-<div class="lab-grid">
+<div class="team-list">
 
-<a href="" target="_blank" rel="noopener noreferrer">
+<a>
 <strong>Birol Cabukusta</strong>
 <small>Group leader</small>
 </a>
 
-
-<a href="https://maastrichtuniversity-my.sharepoint.com/:f:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Plasmid%20maps?d=w7f08cbbc86d64bb1a3f1d2476645718c&csf=1&web=1&e=NXBIcd" target="_blank" rel="noopener noreferrer">
-<strong>Plasmid maps ↗</strong>
-<small>Directory with Snapgene / ApE files</small>
+<a>
+<strong>Shalom Borst Pauwels</strong>
+<small>PhD candidate</small>
+<span class="details">Co-supervised with Jacques Neefjes, LUMC</span>
 </a>
 
-<a href="https://docs.google.com/spreadsheets/d/1UcRC9Q1M1HQB828EIpJKncxTYKl6LJVcALqmpuwYsmM/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
-<strong>Cell lines ↗</strong>
-<small>Cell bank and documentation</small>
+<a>
+<strong>Julia Boeré</strong>
+<small>Research technician</small>
+<span class="details">Lipid droplet homeostasis in familial ALS</span>
 </a>
 
-<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Antibodies.xlsx?d=w047fafa452dc49a1bafb8b15ea36e843&csf=1&web=1&e=efblqI" target="_blank" rel="noopener noreferrer">
-<strong>Antibodies ↗</strong>
-<small>Inventory and validation</small>
+<a>
+<strong>Ye Gao</strong>
+<small>Researcher</small>
 </a>
 
-<a class="not-ready" href="REAGENTS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Reagents ↗</strong>
-<small>Chemicals and consumables</small>
+<a>
+<strong>Sneha Hakke</strong>
+<small>PhD candidate</small>
 </a>
 
-<a class="not-ready" href="FREEZERS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Freezers ↗</strong>
-<small>Storage maps and locations</small>
+<a>
+<strong>Idil Köker</strong>
+<small>PhD candidate</small>
 </a>
 
-</div>
-
-**Birol Cabukusta**\
-  _Group leader_
-
-**Shalom Borst Pauwels**\
-  _PhD candidate_\
-  _(Co-supervision with Jacques Neefjes lab - LUMC)_ 
-
-**Julia Boeré**\
-_Research technician_ \
-\
-**Ye Gao**\
-_Researcher_ \
-\
-**Sneha Hakke**\
-_PhD candidate_ \
-\
-**Idil Köker**\
-_PhD candidate_
-
-
-**Anne Boersema**\
-_MSc Student_
-
-**Dayannara Yepes Mariscal**\
-_MSc Student_
-
-####
-
-
-
-
-
-### Inventories
-
-
-
-### Protocols & Resources
-
-<div class="lab-grid">
-
-<a class="not-ready" href="PROTOCOLS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Protocols ↗</strong>
-<small>Experimental procedures and SOPs</small>
+<a>
+<strong>Anne Boersema</strong>
+<small>MSc student</small>
 </a>
 
-<a class="not-ready" href="EQUIPMENT_URL" target="_blank" rel="noopener noreferrer">
-<strong>Equipment ↗</strong>
-<small>Manuals and instructions</small>
-</a>
-
-<a class="not-ready" href="BIOINFORMATICS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Bioinformatics ↗</strong>
-<small>Scripts and analysis workflows</small>
-</a>
-
-</div>
-
-### Lab Organisation
-
-<div class="lab-grid">
-
-<a href="https://maastrichtuniversity-my.sharepoint.com/:w:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/010_Guidelines%20for%20new%20members.docx?d=wcbee944c889a407ba0b321027cbb2c3b&csf=1&web=1&e=uWMXZn" target="_blank" rel="noopener noreferrer">
-<strong>Lab handbook ↗</strong>
-<small>Onboarding and lab guidelines for new members</small>
-</a>
-
-<a class="not-ready" href="MEETINGS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Lab meetings ↗</strong>
-<small>Schedules and presentations</small>
-</a>
-
-<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/011_Ordering%20sheet.xlsx?d=w7eb233ae913b4d8a8926dba0a7b80801&csf=1&web=1&e=Xrz0DE" target="_blank" rel="noopener noreferrer">
-<strong>Ordering ↗</strong>
-<small>Purchasing and stock management</small>
-</a>
-
-<a class="not-ready" href="RESP_LIST" target="_blank" rel="noopener noreferrer">
-<strong>Lab tasks ↗</strong>
-<small>Responsibilities list of lab members</small>
+<a>
+<strong>Dayannara Yepes Mariscal</strong>
+<small>MSc student</small>
 </a>
 
 </div>
 
 ## Past members
-**Maja Wišnik**\
-_MSc Student_
+
+<div class="team-list past">
+
+<a>
+<strong>Maja Wišnik</strong>
+<small>MSc student</small>
+</a>
+
+</div>
