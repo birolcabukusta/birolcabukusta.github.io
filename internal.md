@@ -46,6 +46,31 @@ title: Lab Members | Cabukusta Research Group
     border-left: 3px solid #ff0f00;
     padding-left: 12px;
 }
+/* In progress */
+.lab-grid a.in-progress {
+    background-color: #fff4e5;
+    border-color: #f0a030;
+    color: #b86500;
+}
+
+/* Not ready */
+.lab-grid a.not-ready {
+    background-color: #ffebeb;
+    border-color: #e57373;
+    color: #c62828;
+}
+
+/* Unavailable */
+.lab-grid a.unavailable {
+    background-color: #f5f5f5;
+    border-color: #dddddd;
+    color: #999999;
+}
+
+/* Disable links without a destination */
+.lab-grid a:not([href]) {
+    cursor: not-allowed;
+}
 </style>
 
 ## Lab Members
