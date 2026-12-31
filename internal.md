@@ -60,7 +60,7 @@ University account.
 
 <div class="lab-grid">
 
-<a href="PLASMIDS_URL" target="_blank" rel="noopener noreferrer">
+<a href="[PLASMIDS_URL](https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Plasmids.xlsx?d=w1f171a6f3b9b4663b7919fcaba2ad3b3&csf=1&web=1&e=bNIiA9)" target="_blank" rel="noopener noreferrer">
 <strong>Plasmids ↗</strong>
 <small>Inventory, maps and sequences</small>
 </a>
