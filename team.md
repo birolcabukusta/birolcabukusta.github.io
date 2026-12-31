@@ -1,5 +1,7 @@
 # Team
 
+## Current team
+
 **Birol Cabukusta**\
   _Group leader_
 
@@ -19,8 +21,6 @@ _PhD candidate_ \
 **Idil Köker**\
 _PhD candidate_
 
-
-## Internship students 
 
 **Anne Boersema**\
 _MSc Student_
