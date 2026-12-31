@@ -26,6 +26,6 @@ nav:
    link: "team"
  - name: "Publications"
    link: "publications"
- - name: "Lab members only"
+ - name: "Members only"
    link: "internal"
 
