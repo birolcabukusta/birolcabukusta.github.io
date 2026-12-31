@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Lab Members | Cabukusta Research Group
+title: Members only | Cabukusta Research Group
+internal: true
 ---
 
 <style>
