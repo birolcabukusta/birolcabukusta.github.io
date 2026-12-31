@@ -48,6 +48,41 @@
 
 ## Current team
 
+<div class="lab-grid">
+
+<a href="" target="_blank" rel="noopener noreferrer">
+<strong>Birol Cabukusta</strong>
+<small>Group leader</small>
+</a>
+
+
+<a href="https://maastrichtuniversity-my.sharepoint.com/:f:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Plasmid%20maps?d=w7f08cbbc86d64bb1a3f1d2476645718c&csf=1&web=1&e=NXBIcd" target="_blank" rel="noopener noreferrer">
+<strong>Plasmid maps ↗</strong>
+<small>Directory with Snapgene / ApE files</small>
+</a>
+
+<a href="https://docs.google.com/spreadsheets/d/1UcRC9Q1M1HQB828EIpJKncxTYKl6LJVcALqmpuwYsmM/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
+<strong>Cell lines ↗</strong>
+<small>Cell bank and documentation</small>
+</a>
+
+<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Antibodies.xlsx?d=w047fafa452dc49a1bafb8b15ea36e843&csf=1&web=1&e=efblqI" target="_blank" rel="noopener noreferrer">
+<strong>Antibodies ↗</strong>
+<small>Inventory and validation</small>
+</a>
+
+<a class="not-ready" href="REAGENTS_URL" target="_blank" rel="noopener noreferrer">
+<strong>Reagents ↗</strong>
+<small>Chemicals and consumables</small>
+</a>
+
+<a class="not-ready" href="FREEZERS_URL" target="_blank" rel="noopener noreferrer">
+<strong>Freezers ↗</strong>
+<small>Storage maps and locations</small>
+</a>
+
+</div>
+
 **Birol Cabukusta**\
   _Group leader_
 
@@ -80,50 +115,9 @@ _MSc Student_
 
 
 
-## Lab Members
-
-<p class="lab-note">
-Resources are accessible to authorised members of the
-Cabukusta Research Group. Sign in with your Maastricht
-University account.
-</p>
-
 ### Inventories
 
-<div class="lab-grid">
 
-<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Plasmids.xlsx?d=w1f171a6f3b9b4663b7919fcaba2ad3b3&csf=1&web=1&e=bNIiA9" target="_blank" rel="noopener noreferrer">
-<strong>Plasmids ↗</strong>
-<small>Inventory, maps and sequences</small>
-</a>
-
-
-<a href="https://maastrichtuniversity-my.sharepoint.com/:f:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Plasmid%20maps?d=w7f08cbbc86d64bb1a3f1d2476645718c&csf=1&web=1&e=NXBIcd" target="_blank" rel="noopener noreferrer">
-<strong>Plasmid maps ↗</strong>
-<small>Directory with Snapgene / ApE files</small>
-</a>
-
-<a href="https://docs.google.com/spreadsheets/d/1UcRC9Q1M1HQB828EIpJKncxTYKl6LJVcALqmpuwYsmM/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
-<strong>Cell lines ↗</strong>
-<small>Cell bank and documentation</small>
-</a>
-
-<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/Antibodies.xlsx?d=w047fafa452dc49a1bafb8b15ea36e843&csf=1&web=1&e=efblqI" target="_blank" rel="noopener noreferrer">
-<strong>Antibodies ↗</strong>
-<small>Inventory and validation</small>
-</a>
-
-<a class="not-ready" href="REAGENTS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Reagents ↗</strong>
-<small>Chemicals and consumables</small>
-</a>
-
-<a class="not-ready" href="FREEZERS_URL" target="_blank" rel="noopener noreferrer">
-<strong>Freezers ↗</strong>
-<small>Storage maps and locations</small>
-</a>
-
-</div>
 
 ### Protocols & Resources
 
