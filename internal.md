@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Members only | Cabukusta Research Group
+title: Members portal | Cabukusta Research Group
 internal: true
 ---
 
