@@ -136,7 +136,7 @@ University account.
 <small>Schedules and presentations</small>
 </a>
 
-<a class="not-ready" href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/011_Ordering%20sheet.xlsx?d=w7eb233ae913b4d8a8926dba0a7b80801&csf=1&web=1&e=Xrz0DE" target="_blank" rel="noopener noreferrer">
+<a href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/011_Ordering%20sheet.xlsx?d=w7eb233ae913b4d8a8926dba0a7b80801&csf=1&web=1&e=Xrz0DE" target="_blank" rel="noopener noreferrer">
 <strong>Ordering ↗</strong>
 <small>Purchasing and stock management</small>
 </a>
