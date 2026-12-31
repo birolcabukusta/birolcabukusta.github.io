@@ -126,9 +126,9 @@ University account.
 
 <div class="lab-grid">
 
-<a class="not-ready" href="HANDBOOK_URL" target="_blank" rel="noopener noreferrer">
+<a href="https://maastrichtuniversity-my.sharepoint.com/:w:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/010_Guidelines%20for%20new%20members.docx?d=wcbee944c889a407ba0b321027cbb2c3b&csf=1&web=1&e=uWMXZn" target="_blank" rel="noopener noreferrer">
 <strong>Lab handbook ↗</strong>
-<small>Onboarding and lab guidelines</small>
+<small>Onboarding and lab guidelines for new members</small>
 </a>
 
 <a class="not-ready" href="MEETINGS_URL" target="_blank" rel="noopener noreferrer">
@@ -136,7 +136,7 @@ University account.
 <small>Schedules and presentations</small>
 </a>
 
-<a class="not-ready" href="ORDERING_URL" target="_blank" rel="noopener noreferrer">
+<a class="not-ready" href="https://maastrichtuniversity-my.sharepoint.com/:x:/r/personal/birol_cabukusta_maastrichtuniversity_nl/Documents/_CabukustaLab/011_Ordering%20sheet.xlsx?d=w7eb233ae913b4d8a8926dba0a7b80801&csf=1&web=1&e=Xrz0DE" target="_blank" rel="noopener noreferrer">
 <strong>Ordering ↗</strong>
 <small>Purchasing and stock management</small>
 </a>
